@@ -62,7 +62,7 @@ export function FeaturedProducts() {
             <FadeIn direction="up">
               <Eyebrow>Our Product Portfolio</Eyebrow>
               <Heading level="h2" className="mt-2">
-                Verified Formulations Catalogue
+                Formulations Catalogue
               </Heading>
               <p className="mt-3 text-base text-slate-600 max-w-2xl leading-relaxed">
                 A commercial portfolio of 20 formulations manufactured under GMP compliance for licensed retail pharmacies, hospital supply, and PCD franchise stockists.
@@ -284,9 +284,6 @@ export function FeaturedProducts() {
                             <div className="flex items-center justify-between mb-2">
                               <span className="text-[10px] font-mono uppercase tracking-wider text-slate-500 font-semibold">
                                 Active Formulation Ingredients
-                              </span>
-                              <span className="text-[10px] font-mono text-brand-forest-700 font-medium">
-                                GMP Verified
                               </span>
                             </div>
                             <div className="grid grid-cols-2 gap-2 text-xs">

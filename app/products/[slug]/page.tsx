@@ -10,13 +10,14 @@ import { Section } from "@/components/ui/section";
 import { Heading } from "@/components/ui/heading";
 import { Eyebrow } from "@/components/ui/eyebrow";
 import { Button } from "@/components/ui/button";
+import { whatsappUrl } from "@/lib/whatsapp";
 import {
   Package,
   Pill,
   Thermometer,
-  AlertTriangle,
   ArrowLeft,
   FileText,
+  MessageCircle,
 } from "lucide-react";
 
 interface ProductPageProps {
@@ -48,12 +49,12 @@ export async function generateMetadata({
     title: `${product.brand_name} (${product.dosage_form})`,
     description: `${product.brand_name} - ${product.generic_composition}. Marketed by Aaliis Pharmaceuticals for wholesale & PCD distribution across Tamil Nadu.`,
     alternates: {
-      canonical: `/products/${slug}`,
+      canonical: `/products/${product.slug}`,
     },
     openGraph: {
       title: `${product.brand_name} (${product.dosage_form}) | Aaliis Pharmaceuticals`,
       description: `${product.brand_name} - ${product.generic_composition}. Licensed wholesale & PCD pharma distribution.`,
-      url: `/products/${slug}`,
+      url: `/products/${product.slug}`,
       siteName: "Aaliis Pharmaceuticals",
       locale: "en_IN",
       type: "website",
@@ -169,21 +170,6 @@ export default async function ProductDetailPage({
                 </p>
               </div>
 
-              {/* Data Conflict / Regulatory Discrepancy Note */}
-              {product.data_conflicts && product.data_conflicts.length > 0 && (
-                <div className="p-4 rounded-xl bg-amber-50/80 border border-amber-300 text-xs text-amber-900 space-y-1.5">
-                  <div className="flex items-center gap-1.5 font-bold uppercase tracking-wider font-mono text-[11px]">
-                    <AlertTriangle className="w-4 h-4 text-amber-700" />
-                    <span>Regulatory Governance: Discrepancy Preserved</span>
-                  </div>
-                  {product.data_conflicts.map((note, idx) => (
-                    <p key={idx} className="text-amber-800 leading-relaxed">
-                      {note}
-                    </p>
-                  ))}
-                </div>
-              )}
-
               {/* Specifications Ledger */}
               <div className="border-t border-b border-slate-200 py-4 grid grid-cols-2 gap-4 text-xs">
                 <div className="flex items-start gap-3">
@@ -289,7 +275,7 @@ export default async function ProductDetailPage({
                         <span className="font-semibold text-slate-900 block">
                           {manufacturer.name}
                         </span>
-                        {manufacturer.quality_reliability_assessment && (
+                        {manufacturer.verification_status === "verified" && manufacturer.quality_reliability_assessment && (
                           <span className="text-[10px] font-mono font-semibold text-brand-forest-800 bg-brand-forest-50 border border-brand-forest-200 px-1.5 py-0.5 rounded mt-0.5 inline-block">
                             {manufacturer.quality_reliability_assessment} Reliability
                           </span>
@@ -298,12 +284,6 @@ export default async function ProductDetailPage({
                     </div>
                   )}
 
-                  {product.source_notes && (
-                    <div className="pt-3 border-t border-slate-200/80 text-[11px] text-slate-500 leading-relaxed">
-                      <span className="font-semibold text-slate-700 font-mono uppercase">Master Record: </span>
-                      {product.source_notes}
-                    </div>
-                  )}
                 </div>
               </div>
             </div>
@@ -320,6 +300,18 @@ export default async function ProductDetailPage({
               >
                 <span>Enquire for PCD Distribution</span>
               </Button>
+              <a
+                href={whatsappUrl(
+                  `Hello Aaliis Pharmaceuticals, I have a business enquiry about ${product.brand_name} (${product.dosage_form}, ${product.pack_size}).`
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex h-11 items-center justify-center gap-2 rounded-lg border border-brand-forest-800 bg-white px-5 text-sm font-medium text-brand-forest-800 transition-colors hover:bg-brand-forest-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-forest-900"
+              >
+                <MessageCircle className="w-4 h-4" aria-hidden="true" />
+                WhatsApp Us
+                <span className="sr-only">(opens in a new tab)</span>
+              </a>
               <Button
                 href="/contact"
                 variant="outline"

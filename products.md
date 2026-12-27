@@ -233,7 +233,7 @@ One tablet daily for adults or as directed by healthcare professional.
 
 ---
 
-## 13. Panvolis-DSR
+## 13. Pantolis-DSR
 
 ![Pantolis-DSR Product Image](./images/pantolis-dsr.webp)
 

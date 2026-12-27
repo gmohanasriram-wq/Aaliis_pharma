@@ -43,7 +43,7 @@ export const manufacturersData: Manufacturer[] = [
       "External preparations",
     ],
     quality_reliability_assessment: "High",
-    verification_status: "verified",
+    verification_status: "needs_verification", // licence number still undocumented
     source_notes:
       "WHO-GMP status stated by manufacturer with comprehensive dosage-form capabilities.",
   },
@@ -77,7 +77,7 @@ export const manufacturersData: Manufacturer[] = [
     who_gmp_gmp_status:
       "GMP compliance and GMP-certified manufacturing plants stated by group.",
     iso_certifications:
-      "ISO standards adherence stated by group (certificate number pending verification).",
+      "ISO standards adherence stated by group.",
     regulatory_information:
       "Drug licences and FSSAI documented in Aaliis supplier invoice. GSTIN: 05ABBFA5741J2ZL.",
     manufacturing_capabilities: [

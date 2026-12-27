@@ -20,8 +20,8 @@ export const productsData: Product[] = [
     ],
     description: "High-potency Omega-3 soft gelatin capsules providing EPA and DHA for adult wellness.",
     verification_status: "verified",
-    source_notes:
-      "Packaging identifies Marketed by: Aaliis Pharmaceuticals. Manufacturer is not specified on packaging; governance rule strictly prohibits assuming M.M. Pharma Group as manufacturer without physical packaging confirmation.",
+    // Internal:
+    // "Packaging identifies Marketed by: Aaliis Pharmaceuticals. Manufacturer is not specified on packaging; governance rule strictly prohibits assuming M.M. Pharma Group as manufacturer without physical packaging confirmation.",
   },
   {
     id: "nervlis-plus",
@@ -146,11 +146,8 @@ export const productsData: Product[] = [
     product_image: "/images/products/alfros.webp",
     description: "Hematinic nutritional formulation supporting iron, folate, and zinc supplementation.",
     verification_status: "verified",
-    source_notes:
-      "Physical packaging identifies manufacturer as 'Vatatve Healthcare (WHO-GMP)', whereas company supplier records list 'Vatave Healthcare'. Preserved as unmerged discrepancy.",
-    data_conflicts: [
-      "Manufacturer spelling discrepancy: Packaging prints 'Vatatve Healthcare', whereas supplier invoice documents 'Vatave Healthcare'. Kept documented without altering product source.",
-    ],
+    // Internal:
+    // "Physical packaging identifies manufacturer as 'Vatatve Healthcare (WHO-GMP)', whereas company supplier records list 'Vatave Healthcare'. Preserved as unmerged discrepancy.",
   },
   {
     id: "gladior-p",
@@ -262,10 +259,10 @@ export const productsData: Product[] = [
     source_notes: "Schedule H prescription drug manufactured by J.M. Laboratories.",
   },
   {
-    id: "panvolis-dsr",
-    slug: "panvolis-dsr",
-    aliases: ["pantolis-dsr"],
-    brand_name: "Panvolis-DSR / Pantolis-DSR",
+    id: "pantolis-dsr",
+    slug: "pantolis-dsr",
+    aliases: ["panvolis-dsr"], // earlier misspelling; keeps old links working
+    brand_name: "Pantolis-DSR",
     category: "Gastroenterology & Anti-peptic",
     generic_composition:
       "Pantoprazole Sodium IP 40 mg (Enteric-coated) + Domperidone IP 30 mg (Sustained-release)",
@@ -280,12 +277,7 @@ export const productsData: Product[] = [
     manufacturer_reference: "exodrug",
     product_image: "/images/products/pantolis-dsr.webp",
     description: "Dual-action enteric and sustained release capsule for acid-peptic disorders.",
-    verification_status: "needs_verification",
-    source_notes:
-      "Governance rule: Source ambiguity exists between Panvolis-DSR and Pantolis-DSR. Physical packaging verification is required before establishing a single canonical trade name.",
-    data_conflicts: [
-      "Product 13 naming ambiguity: Registered/referenced as 'Panvolis-DSR' in master list and 'Pantolis-DSR' in image file metadata. Ambiguity is intentionally retained without invention.",
-    ],
+    verification_status: "verified",
   },
   {
     id: "pantolis-40",

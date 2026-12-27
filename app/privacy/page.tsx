@@ -51,7 +51,7 @@ export default function PrivacyPage() {
               Privacy Policy
             </Heading>
             <p className="mt-3 text-xs sm:text-sm font-mono text-slate-500 uppercase tracking-wider">
-              Effective Date: 17 February 2025 • {companyData.legalName}
+              Last Updated: 27 December 2026 • {companyData.legalName}
             </p>
           </div>
         </FadeIn>
@@ -69,7 +69,7 @@ export default function PrivacyPage() {
             <section className="space-y-3 pt-6 border-t border-slate-200">
               <h2 className="text-lg font-bold text-slate-900">2. B2B Commercial Information Collected</h2>
               <p>
-                We collect only commercial details necessary to evaluate wholesale and PCD distribution relationships, such as contact name, pharmacy or company name, business phone number, email address, city, and licensing credentials. We do not solicit personal patient health information.
+                We collect only commercial details necessary to evaluate wholesale and PCD distribution relationships, such as contact name, pharmacy or company name, business phone number, email address, city, district, business type, products of interest, any message you write, and licensing credentials where you provide them. We do not solicit personal patient health information.
               </p>
             </section>
 
@@ -87,7 +87,10 @@ export default function PrivacyPage() {
             <section className="space-y-3 pt-6 border-t border-slate-200">
               <h2 className="text-lg font-bold text-slate-900">4. Third-Party Sharing</h2>
               <p>
-                We do not sell, rent, or trade business contact information to third-party marketing companies. Data may be shared only with regulatory authorities where required by Indian statutory law or drug licensing mandates.
+                We do not sell, rent, or trade business contact information to third-party marketing companies. Data may be shared with regulatory authorities where required by Indian statutory law or drug licensing mandates, and with the service providers described below.
+              </p>
+              <p>
+                Enquiries submitted through this website are transmitted to our business inbox by Resend, a third-party email delivery service, and received in a Gmail mailbox operated by Google. These providers process your enquiry details in order to deliver and store the email, and may do so on servers outside India. If you choose to contact us through WhatsApp, your messages are handled under WhatsApp&apos;s own privacy policy.
               </p>
             </section>
 

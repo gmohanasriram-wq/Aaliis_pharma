@@ -28,7 +28,7 @@ export function CtaSection() {
               </Heading>
 
               <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-                Whether you operate a licensed retail pharmacy, manage hospital procurement, or seek dedicated PCD franchise distribution rights in your district, our team is ready to coordinate verified formulation supplies.
+                Whether you operate a licensed retail pharmacy, manage hospital procurement, or seek dedicated PCD franchise distribution rights in your district, our team is ready to coordinate formulation supplies.
               </p>
 
               {/* Action Buttons */}

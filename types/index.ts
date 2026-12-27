@@ -80,7 +80,6 @@ export interface Product {
   colour?: string;
   verification_status: VerificationStatus;
   source_notes?: string;
-  data_conflicts?: string[];
   aliases?: string[];
 }
 

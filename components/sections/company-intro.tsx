@@ -63,7 +63,7 @@ export function CompanyIntro() {
                   <strong className="text-slate-900 font-semibold">{companyData.legalName}</strong> is a registered partnership pharmaceutical enterprise established on {companyData.establishedDate}. Operating from Chennai, we serve as an institutional wholesale partner for licensed pharmacies, clinical hospitals, and regional healthcare distributors.
                 </p>
                 <p>
-                  Our commercial model is intentionally structured: we bridge certified pharmaceutical manufacturing facilities with frontline healthcare institutions across Tamil Nadu—delivering verified formulations with full regulatory transparency.
+                  Our commercial model is intentionally structured: we connect pharmaceutical manufacturers with frontline healthcare institutions across Tamil Nadu—delivering formulations with transparent documentation.
                 </p>
               </div>
 

@@ -54,7 +54,7 @@ export default function AboutPage() {
               About {companyData.tradeName}
             </Heading>
             <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
-              {companyData.tradeName} is an established pharmaceutical enterprise headquartered in Chennai, operating primarily as a B2B PCD pharma distributor. We supply verified, quality-tested pharmaceutical formulations to pharmacies, hospitals, and licensed distributors across all districts of Tamil Nadu.
+              {companyData.tradeName} is an established pharmaceutical enterprise headquartered in Chennai, operating primarily as a B2B PCD pharma distributor. We supply pharmaceutical formulations to pharmacies, hospitals, and licensed distributors across all districts of Tamil Nadu.
             </p>
           </div>
         </FadeIn>

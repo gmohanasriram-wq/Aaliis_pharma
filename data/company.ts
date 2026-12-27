@@ -38,8 +38,8 @@ export const companyData: CompanyInfo = {
     {
       name: "M. Gopi",
       designation: "Regional Business Manager",
-      notes:
-        "Official designation documented on visiting card. Must not be published as CEO without verified corporate documentation.",
+      // Internal:
+      // "Official designation documented on visiting card. Must not be published as CEO without verified corporate documentation.",
     },
     {
       name: "S. RAGU RAMAN",
@@ -50,5 +50,5 @@ export const companyData: CompanyInfo = {
   ],
   logoPath: "/images/branding/aaliis-pharmaceutical-logo.png",
   websitePositioning:
-    "B2B PCD pharmaceutical company supplying verified formulations to pharmacies, hospitals, and distributors across Tamil Nadu. Direct-to-patient sales are not conducted.",
+    "B2B PCD pharmaceutical company supplying formulations to pharmacies, hospitals, and distributors across Tamil Nadu. Direct-to-patient sales are not conducted.",
 };

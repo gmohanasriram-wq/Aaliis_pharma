@@ -310,7 +310,7 @@ export function Hero() {
 
                 {/* Editorial Subtitle with Disciplined Scope */}
                 <p className="mt-3 sm:mt-4 text-sm sm:text-base text-slate-600 max-w-xl leading-relaxed">
-                  {companyData.legalName} is an authorized B2B wholesale pharmaceutical distributor operating across Tamil Nadu under Form 20B and 21B licences. We supply 20 verified commercial formulations strictly to registered pharmacies, hospitals, and licensed distributors—maintaining disciplined institutional supply with zero retail operations.
+                  {companyData.legalName} is an authorized B2B wholesale pharmaceutical distributor operating across Tamil Nadu under Form 20B and 21B licences. We supply 20 commercial formulations strictly to registered pharmacies, hospitals, and licensed distributors—maintaining disciplined institutional supply with zero retail operations.
                 </p>
 
                 {/* Primary & Secondary Actions (Clean, dignified CTAs) */}
@@ -373,7 +373,7 @@ export function Hero() {
                 <div className="mt-4 sm:mt-5 text-center">
                   <div className="flex items-center justify-center gap-2">
                     <span className="font-mono text-xs font-bold text-slate-900 tracking-wider">
-                      MAXYCOD<sup className="text-[9px] font-semibold text-slate-600">®</sup>
+                      MAXYCOD
                     </span>
                     <span className="text-slate-600">•</span>
                     <span className="font-mono text-micro-lg text-slate-600 font-medium">
