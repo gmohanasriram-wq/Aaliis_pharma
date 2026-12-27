@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
+import { FloatingWhatsApp } from "@/components/layout/floating-whatsapp";
 import { SmoothScroll } from "@/components/layout/smooth-scroll";
 import { companyData } from "@/data/company";
 
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
     template: `%s | ${companyData.tradeName}`,
   },
   description:
-    "Aaliis Pharmaceuticals is a B2B PCD pharma distributor supplying verified pharmaceutical formulations across Tamil Nadu to pharmacies, hospitals, and distributors.",
+    "Aaliis Pharmaceuticals is a B2B PCD pharma distributor supplying pharmaceutical formulations across Tamil Nadu to pharmacies, hospitals, and distributors.",
   keywords: [
     "PCD pharma company in Tamil Nadu",
     "Pharmaceutical distributor Tamil Nadu",
@@ -92,6 +93,7 @@ export default function RootLayout({
           </main>
           <Footer />
         </SmoothScroll>
+        <FloatingWhatsApp />
       </body>
     </html>
   );

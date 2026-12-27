@@ -146,7 +146,7 @@ Important engineering rule:
 10. Rabedon-DSR
 11. Biolis-M
 12. Gladior-SP
-13. Panvolis-DSR / Pantolis-DSR — exact naming should be verified against packaging
+13. Pantolis-DSR
 14. Pantolis-40
 15. Pregawin-NT
 16. Etozen-MR

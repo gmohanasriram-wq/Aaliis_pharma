@@ -48,7 +48,7 @@ export function StandardsOverview({ limit }: StandardsOverviewProps = {}) {
                   {/* Top row: Name & Assessment */}
                   <div className="flex items-start justify-between gap-3 mb-4 pb-3 border-b border-slate-100">
                     <div>
-                      <Eyebrow size="micro">Licensed Facility</Eyebrow>
+                      <Eyebrow size="micro">Manufacturing Partner</Eyebrow>
                       <CardTitle className="mt-0.5 text-lg">{partner.name}</CardTitle>
                     </div>
                     {partner.quality_reliability_assessment && (

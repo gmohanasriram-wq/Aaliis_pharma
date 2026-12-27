@@ -13,14 +13,14 @@ import { Eyebrow } from "@/components/ui/eyebrow";
 export const metadata: Metadata = {
   title: "Pharmaceutical Products Catalogue",
   description:
-    "Explore our complete range of 20 verified pharmaceutical formulations across pain & musculoskeletal, neurology, gastroenterology, nutraceuticals, and parenteral injections.",
+    "Explore our complete range of 20 pharmaceutical formulations across pain & musculoskeletal, neurology, gastroenterology, nutraceuticals, and parenteral injections.",
   alternates: {
     canonical: "/products",
   },
   openGraph: {
     title: "Pharmaceutical Products Catalogue | Aaliis Pharmaceuticals",
     description:
-      "Explore 20 verified pharmaceutical formulations across pain, neurology, gastroenterology, nutraceuticals, and injectables for wholesale & PCD distribution across Tamil Nadu.",
+      "Explore 20 pharmaceutical formulations across pain, neurology, gastroenterology, nutraceuticals, and injectables for wholesale & PCD distribution across Tamil Nadu.",
     url: "/products",
     siteName: companyData.tradeName,
     locale: "en_IN",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Pharmaceutical Products Catalogue | Aaliis Pharmaceuticals",
     description:
-      "Explore 20 verified formulations for wholesale & PCD distribution across Tamil Nadu.",
+      "Explore 20 formulations for wholesale & PCD distribution across Tamil Nadu.",
     images: [companyData.logoPath],
   },
 };
@@ -68,7 +68,7 @@ export default function ProductsPage() {
               Pharmaceutical Formulations
             </Heading>
             <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
-              Full product portfolio of 20 verified formulations marketed by Aaliis Pharmaceuticals. All products are supplied in standard commercial packaging for licensed pharmacies, hospitals, and PCD franchise partners.
+              Full product portfolio of 20 formulations marketed by Aaliis Pharmaceuticals. All products are supplied in standard commercial packaging for licensed pharmacies, hospitals, and PCD franchise partners.
             </p>
 
             <div className="mt-6 flex items-start gap-3 p-4 bg-brand-forest-50/70 border border-brand-forest-200 rounded-2xl text-xs text-slate-700 leading-relaxed">

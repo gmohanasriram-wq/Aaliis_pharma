@@ -13,10 +13,10 @@ export function QualitySection() {
   const protocols = [
     {
       code: "PROTOCOL 01",
-      title: "Schedule M & WHO-GMP Sourcing",
+      title: "GMP-Focused Sourcing",
       focus: "Manufacturing Compliance",
       details:
-        "We source formulations from licensed pharmaceutical facilities with documented Schedule M / WHO-GMP compliance, equipped with internal analytical laboratories.",
+        "We select manufacturing partners with attention to GMP compliance, quality-management systems, and regulatory documentation.",
     },
     {
       code: "PROTOCOL 02",
@@ -37,7 +37,7 @@ export function QualitySection() {
       title: "Closed B2B Distribution Chain",
       focus: "Channel Protection",
       details:
-        "Products move exclusively through verified B2B wholesale channels. We never engage in open retail or direct-to-patient dispensing, ensuring responsible handling.",
+        "Products move exclusively through B2B wholesale channels. We never engage in open retail or direct-to-patient dispensing, ensuring responsible handling.",
     },
   ];
 
@@ -62,7 +62,7 @@ export function QualitySection() {
               </p>
               <div className="flex items-center gap-2 pt-2 text-micro-lg font-mono text-brand-forest-900 uppercase tracking-wider font-semibold">
                 <ShieldCheck className="w-3.5 h-3.5 text-brand-forest-700 shrink-0" />
-                <span>FORM 20B/21B AUDIT TRAIL VERIFIED</span>
+                <span>FORM 20B/21B LICENSED WHOLESALE</span>
               </div>
             </FadeIn>
           </div>

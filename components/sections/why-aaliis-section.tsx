@@ -22,7 +22,7 @@ export function WhyAaliisSection() {
       index: "02",
       title: "Documented Manufacturing Governance",
       summary:
-        "We source formulations from licensed pharmaceutical facilities with documented Schedule M and WHO-GMP compliance, backed by dedicated analytical quality control laboratories and regulatory inspections.",
+        "We select manufacturing partners with attention to GMP compliance, quality-management systems, and regulatory documentation, and publish the details documented or declared by each manufacturer.",
     },
     {
       index: "03",

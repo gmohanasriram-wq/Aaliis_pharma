@@ -12,14 +12,14 @@ import { Eyebrow } from "@/components/ui/eyebrow";
 export const metadata: Metadata = {
   title: "Why Aaliis | Quality & Regulatory Credibility",
   description:
-    "Learn why pharmacies and hospital distributors in Tamil Nadu partner with Aaliis Pharmaceuticals for reliable formulations and documented GMP compliance.",
+    "Learn why pharmacies and hospital distributors in Tamil Nadu partner with Aaliis Pharmaceuticals for formulation supply and transparent manufacturer documentation.",
   alternates: {
     canonical: "/why-aaliis",
   },
   openGraph: {
     title: "Why Partner with Aaliis Pharmaceuticals | Quality & Standards",
     description:
-      "Learn why pharmacies and hospital distributors partner with Aaliis Pharmaceuticals for verified formulations and documented GMP manufacturing compliance.",
+      "Learn why pharmacies and hospital distributors partner with Aaliis Pharmaceuticals for formulation supply and transparent manufacturer documentation.",
     url: "/why-aaliis",
     siteName: companyData.tradeName,
     locale: "en_IN",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Why Aaliis | Quality & Regulatory Credibility",
     description:
-      "Transparent GMP compliance and institutional reliability for pharmaceutical distribution in Tamil Nadu.",
+      "Transparent manufacturer documentation and B2B supply for pharmaceutical distribution in Tamil Nadu.",
     images: [companyData.logoPath],
   },
 };
@@ -56,7 +56,7 @@ export default function WhyAaliisPage() {
                 Why Partner with {companyData.tradeName}
               </Heading>
               <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
-                We provide healthcare distributors, institutional pharmacies, and hospital procurement teams across Tamil Nadu with verified, high-potency formulations backed by transparent regulatory compliance and dependable wholesale supply.
+                We provide healthcare distributors, institutional pharmacies, and hospital procurement teams across Tamil Nadu with pharmaceutical formulations backed by transparent documentation and dependable wholesale supply.
               </p>
             </div>
           </FadeIn>
@@ -70,14 +70,14 @@ export default function WhyAaliisPage() {
                     <ShieldCheck className="w-5 h-5 text-brand-forest-800" />
                   </div>
                   <h2 className="font-bold text-slate-900 text-base">
-                    Verified Manufacturing Partners
+                    Documented Manufacturing Partners
                   </h2>
                   <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
-                    All formulations are sourced from audited partner facilities with documented WHO-GMP compliance, active state drug licences, and rigorous analytical quality testing.
+                    We select manufacturing partners with attention to GMP compliance, quality-management systems, and regulatory documentation. The partner details below state what is documented or declared by each manufacturer.
                   </p>
                 </div>
                 <div className="pt-3 border-t border-slate-200/80 text-[11px] font-mono text-slate-500">
-                  WHO-GMP • ISO 9001:2015 SOURCING
+                  GMP • LICENCE DOCUMENTATION
                 </div>
               </div>
 

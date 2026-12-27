@@ -15,7 +15,7 @@ import { ContactOverview } from "@/components/sections/contact-overview";
 export const metadata: Metadata = {
   title: "PCD Pharma Company in Tamil Nadu | Wholesale & Institutional Supply",
   description:
-    "Aaliis Pharmaceuticals is a B2B PCD pharma distributor supplying 20 verified formulations across Tamil Nadu to pharmacies, hospitals, and medical distributors.",
+    "Aaliis Pharmaceuticals is a B2B PCD pharma distributor supplying 20 formulations across Tamil Nadu to pharmacies, hospitals, and medical distributors.",
   alternates: {
     canonical: "/",
   },
